@@ -43,7 +43,7 @@ def mejor_movimiento(palos):
 
 # -------- JUEGO INTERACTIVO --------
 def jugar():
-    print("🎮 Bienvenido al Juego de los Palos")
+    print(" Bienvenido al Juego de los Palos")
     print("Reglas:")
     print("- Puedes retirar 1, 2 o 3 palos por turno.")
     print("- Pierde quien retire el último palo.\n")
@@ -69,22 +69,23 @@ def jugar():
             palos -= movimiento
 
             if palos == 0:
-                print("\n💀 Retiraste el último palo. ¡Perdiste!")
+                print("\n Retiraste el último palo. ¡Perdiste!")
                 break
 
             turno_humano = False
 
         else:
             movimiento = mejor_movimiento(palos)
-            print(f"🤖 La IA retira {movimiento} palo(s).")
+            print(f" La IA retira {movimiento} palo(s).")
             palos -= movimiento
 
             if palos == 0:
-                print("\n🎉 ¡La IA retiró el último palo y pierde! ¡Ganaste!")
+                print("\n ¡La IA retiró el último palo y pierde! ¡Ganaste!")
                 break
 
             turno_humano = True
 
 
 # -------- INICIAR JUEGO --------
+
 jugar()
